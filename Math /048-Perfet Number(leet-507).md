@@ -542,7 +542,8 @@ No additional data structures are required.
 
 The following is the **original screenshot of your accepted LeetCode submission**, showing the runtime, memory usage, and percentile rankings.
 
-![LeetCode Perfect Number accepted submission screenshot](sandbox:/mnt/data/Screenshot%202026-12-03%20231749.webp)
+<img width="1917" height="908" alt="Screenshot 2026-12-03 231749" src="https://github.com/user-attachments/assets/c696779a-b906-4098-a9d8-520d69f7fcdf" />
+
 
 ### Submission Performance
 
