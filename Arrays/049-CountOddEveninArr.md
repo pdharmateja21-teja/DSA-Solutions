@@ -348,8 +348,8 @@ Two counter variables are used, along with a fixed-size result array of length `
 
 The following is the **original GeeksforGeeks screenshot**, showing the problem statement, examples, constraints, and your Java implementation.
 
-![GeeksforGeeks Count Odd and Even problem and Java solution](<img width="1910" height="826" alt="image" src="https://github.com/user-attachments/assets/1d8f6b8f-3adc-4582-8dd6-5c51668aaf98" />
-)
+<img width="1910" height="826" alt="image" src="https://github.com/user-attachments/assets/e016f609-720f-4295-a792-d18bd8e0ed7f" />
+
 
 ---
 
